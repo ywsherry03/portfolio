@@ -1,15 +1,3 @@
 # Between Logic and Imagination
 
-Sherry Wang's interactive portfolio, inspired by Chinese cyberpunk architecture. Explore my interdisciplinary background, professional journey, and creative projects through a cinematic interface.
-
-## Features
-- Scroll-driven cinematic journey
-- Interactive About Me and career timeline
-- Playable creative projects
-- Quick View for easy navigation
-
-## Run locally
-Open `index.html` in a modern browser, keeping the `assets/` folder alongside it.
-
-## Deployment
-Designed for GitHub Pages using the `main` branch and root directory.
+Open index.html in a modern browser, or publish this folder using any static web host. Includes the supplied video, original reference backgrounds, interactive About Me, career chapters, and three external playable project links. Project covers are illustrative, not screenshots.
